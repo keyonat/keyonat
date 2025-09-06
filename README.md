@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I’m Keyona 👋
 
-<!--
-**keyonat/keyonat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌟 Creative problem-solver pivoting from HR Faculty to **Digital Product Design** and **Applied AI**.  
+🎓 B.S. in Computer Software Technology (University of Arizona Global Campus, 2023)  
+🎨 I love designing, creating, and making technology feel more human.  
+📖 1/2 Host of the *It’s a Beautiful Mess* podcast.  
+---
 
-Here are some ideas to get you started:
+## 🌱 What I’m Learning
+- Digital Product Design (UX/UI in Figma)  
+- Applied AI (using ChatGPT & Codex to design smarter products)  
+- Cloud fundamentals (AWS Foundations)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Projects (in progress)
+- **Bible Study Companion** – AI-powered scripture helper  
+- **Portfolio Website** – design playground  
+- *More to come — I’m learning in public!*  
+
+---
+
+## 💡 Quote I Live By
+*“Progress, not perfection — every step forward matters.”*  
+
+---
+
+## 📬 Let’s Connect
+- LinkedIn: www.linkedin.com/in/keyona-teamer  
+- Email: keyonateamer@yahoo.com 
+
