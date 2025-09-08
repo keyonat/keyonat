@@ -14,8 +14,7 @@
 ---
 
 ## 🚀 Projects (in progress)
-- **Bible Study Companion** – AI-powered scripture helper  
-- **Portfolio Website** – design playground  
+- **Marriage Journal**** - AI-powered journal with ML.
 - *More to come — I’m learning in public!*  
 
 ---
