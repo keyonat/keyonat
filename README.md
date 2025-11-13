@@ -8,7 +8,7 @@
 
 ## 🌱 What I’m Learning
 - Digital Product Design (UX/UI in Figma)  
-- Applied AI (using ChatGPT & Codex to design smarter products)  
+- Applied AI (using ChatGPT to design smarter products)  
 - Cloud fundamentals (AWS Foundations)  
 
 ---
